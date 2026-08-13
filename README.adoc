@@ -1,0 +1,4 @@
+== Music App Challenge
+
+This is an app that lets me learn UIKit using programmatical layouting by mimicking 
+commonly found music player apps in the wild. 
