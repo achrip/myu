@@ -1,0 +1,50 @@
+name: Myu
+options: 
+  bundlePrefix: com.github.achrip
+  deploymentTarget: 
+    iOS: "11.0"
+  developmentLanguage: en
+  groupSortPosition: top
+  createIntermediateGroups: true
+
+targets: 
+  Myu: 
+    type: application
+    platform: iOS
+    deploymentTarget: "11.0"
+
+    sources: [Myu] 
+    settings: 
+      base: 
+        # Swift settings & standard app defaults
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1" # 1 = iPhone, 2 = iPad (1,2 = universal)
+        PRODUCT_BUNDLE_IDENTIFIER: com.github.achrip.Myu
+
+        # Remove Main Storyboard requirement for Programmatic UI
+        UIMainStoryboardFile: ""
+        
+        # Deployment target explicit setting 
+      IPHONEOS_deployment_target: "11.0"
+
+    info: 
+      path: Myu/Info.plist
+      properties: 
+        CFBundleDisplayName: Myu
+        UILaunchStoryboardName: LaunchScreen
+
+        # Supported orientations
+        UISupportedInterfaceOrientations: 
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+
+        # SceneDelegate configuration
+        UIApplicationSceneManifest: 
+          UIApplicationSupportMultipleScenes: false
+          UISceneConfigurations: 
+            UIWindowSceneSessionRoleApplication: 
+              - UISceneConfigurationName: Default Configuration
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).SceneDelegate
+        
+      
