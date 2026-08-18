@@ -55,4 +55,4 @@ schemes:
       targets: 
         Myu: all
     run: 
-      config: debug
+      config: Debug
